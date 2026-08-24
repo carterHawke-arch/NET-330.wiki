@@ -20,7 +20,7 @@ in console
 9. ``` en ``` english
 10. ``` rename flash:config.old flash:config.text ``` enter
 11. ``` copy flash:config.text system:running-config ``` enter
-12. ``` configure terminal ```
+12. ``` configure terminal ``` badpassword
 
 ```!--- To overwrite existing secret password
 
