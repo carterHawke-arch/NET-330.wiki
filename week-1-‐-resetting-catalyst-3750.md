@@ -50,4 +50,12 @@ Sw1(config-line)#password <new_console_password>
 13. exit config-line with ``` exit ```
 14. ``` write memory ```
 
-1841 router
+**console commands**
+
+| purpose | command |
+|---|---|
+| Save config | `copy running-config startup-config` (or `write memory`) |
+| Set enable secret | `enable secret <password>` |
+| Set hostname | `hostname SW1` |
+| Enter privileged mode | `enable` |
+| enter settings | `configure terminal` |
