@@ -42,15 +42,24 @@ Equipment:
         Under Session - Select Serial and change the COM port to the # from Step 2:
         Click Open - Hit Enter and you should have access!
 
+
 3. Subnet for Foster is 192.168.3.0/24 
+in router console
+
 
 Subnet for Skiff is 192.168.1.0/24
 
-4. Configure appropriate IP's on the router FastEthernet Interfaces
+4. Configure appropriate IP's on the router FastEthernet Interfaces using kali 
+ip a to find ethernet interface
+ip addr add 192...../24 dev eth0
+ip addr del default
+sudo systemctl restart NetworkManager
+
 
 5  Configure appropriate IP's on the Laptop and server (Use Bootable Kali - see below)*
 
 6. Ping server from laptop
+ping 192.168.1.2
 
 Take notes for your tech journal - we will be consoling into Cisco gear often!
 
