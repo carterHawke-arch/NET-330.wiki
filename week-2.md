@@ -65,7 +65,7 @@ Take notes for your tech journal - we will be consoling into Cisco gear often!
 
 Submit: screenshot of successful ping
 
- 
+ [successful_ping](https://drive.google.com/file/d/1DdP6VfS25biRMKmjveCUSgL9Q2Brl_x0/view?usp=sharing)
 
 Practice Saving Router config
 
@@ -87,3 +87,24 @@ Booting Classroom NUCS to Kali Linux
     If needed:
         Username: kali
         Password: kali
+
+
+Save Config Practice
+
+ 1. Enter Privileged EXEC Mode
+- Type `enable` at `Router>` prompt
+- Prompt changes to `Router#`
+
+ 2. Save Config
+- Command: `copy running-config startup-config`
+- Press Enter to accept default filename
+- Wait for `[OK]`
+
+ 3. Power Off
+- Use physical power button
+- Safe since config is already saved
+
+ 4. Power Back On & Verify
+- Wait for boot to finish
+- `enable` → `show ip interface brief`
+- Confirm interface IPs are still present
