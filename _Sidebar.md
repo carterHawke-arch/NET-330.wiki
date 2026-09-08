@@ -2,4 +2,4 @@
 
 [week 2](https://github.com/carterHawke-arch/NET-330/wiki/week-2)
 
-[subnet design](
+[subnet design](https://github.com/carterHawke-arch/NET-330/wiki/Subnet-Design)
