@@ -399,14 +399,14 @@ copy running-config startup-config
 
 ## 7. Build Order Checklist
 
-1. Place 3x 3560-24PS MLS switches, 6x 2960 edge switches, 6x PCs per the diagram.
-2. Cable: each MLS to its two edge switches (copper straight-through); each edge switch to its PC.
-3. Cable the three MLS switches to each other
+1. Place 3x 3560-24PS MLS switches, 6x 2960 edge switches, 6x PCs.
+2. Connect each MLS to the two edge switches (copper straight-through) each edge switch to the PC.
+3. Connect the three MLS switches to each other
 4. cli in each MLS, write its full config block above.
 5. cli in each edge switch, write its config block above.
 6. Set static IPs on each PC.
 7. On every switch: `copy run start` to save — configs are lost on reboot otherwise.
-8. Test: from west-clinic-pc's command prompt, `ping 192.168.31.10` (east-admin-pc). Screenshot the successful reply for your deliverable.
+8. Test: from west-clinic-pc's command prompt, `ping 192.168.31.10` (east-admin-pc).
 
 ---
 
@@ -417,3 +417,6 @@ copy running-config startup-config
 - **Gi0/1 / Gi0/2 show "unassigned" for IP**: missing `no switchport` before `ip address` on that interface
 - **Ping fails between sites but works within a site**: confirm `show ip ospf neighbor` shows `FULL` (not `2WAY` or empty) on every MLS, then confirm 
 - **Config disappears after closing Packet Tracer**: forgot `copy run start` on device.
+
+## Deliverable:
+<img width="687" height="630" alt="image" src="https://github.com/user-attachments/assets/4396c03b-31b9-415f-8ebb-e5d1b091acd0" />
