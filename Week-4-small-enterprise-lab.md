@@ -1,6 +1,9 @@
 # Lab 4-1: Small Enterprise Class Lab
 NET-330
 
+## Deliverable:
+<img width="687" height="630" alt="image" src="https://github.com/user-attachments/assets/4396c03b-31b9-415f-8ebb-e5d1b091acd0" />
+
 ## 1. IP Addressing Plan
 
 | Site | VLAN Name | VLAN # | Network | Gateway (SVI on MLS) |
@@ -417,6 +420,3 @@ copy running-config startup-config
 - **Gi0/1 / Gi0/2 show "unassigned" for IP**: missing `no switchport` before `ip address` on that interface
 - **Ping fails between sites but works within a site**: confirm `show ip ospf neighbor` shows `FULL` (not `2WAY` or empty) on every MLS, then confirm 
 - **Config disappears after closing Packet Tracer**: forgot `copy run start` on device.
-
-## Deliverable:
-<img width="687" height="630" alt="image" src="https://github.com/user-attachments/assets/4396c03b-31b9-415f-8ebb-e5d1b091acd0" />
